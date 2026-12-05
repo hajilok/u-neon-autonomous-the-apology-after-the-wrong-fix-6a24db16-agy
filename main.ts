@@ -4,7 +4,7 @@ const OUTPUT_DIR = "/output";
 const OUTPUT_PATH = "/output/entry.txt";
 
 const APOLOGY =
-  "Sorry I fixed the wrong bug and refunded everyone while patiently explaining why charging people was a glitch.";
+  'Sorry I confidently fixed the wrong bug, unmuted you mid-rant, and popped up "All set!" over the mute button.';
 
 function validateEntry(text: string): void {
   const chars = Array.from(text).length;
